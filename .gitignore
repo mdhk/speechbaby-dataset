@@ -1,3 +1,11 @@
+# macOS files
+.DS_Store
+__MACOSX/
+
+# environment
+uv.lock
+sb-data-env/*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

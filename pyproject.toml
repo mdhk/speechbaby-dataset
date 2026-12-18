@@ -1,0 +1,19 @@
+[project]
+name = "speechbaby-dataset"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "librosa>=1.0.1",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "tqdm",
+]
+
+[tool.uv]
+python-preference = "only-managed"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+]
